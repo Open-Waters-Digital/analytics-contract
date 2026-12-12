@@ -4,7 +4,7 @@
   "description": "The Open Waters analytics contract: the shared event list, and the browser, server and consent helpers every client site uses to send it to PostHog.",
   "license": "UNLICENSED",
   "type": "module",
-  "packageManager": "pnpm@11.29.0",
+  "packageManager": "pnpm@11.29.1",
   "engines": {
     "node": ">=22.12.0"
   },
@@ -74,7 +74,7 @@
     "eslint": "^9.39.5",
     "globals": "^17.12.0",
     "happy-dom": "^21.0.4",
-    "posthog-js": "1.456.3",
+    "posthog-js": "1.458.8",
     "posthog-node": "5.74.0",
     "prettier": "^3.9.8",
     "tsx": "^4.23.15",
